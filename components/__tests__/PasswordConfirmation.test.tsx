@@ -1,0 +1,25 @@
+import { render, screen, fireEvent, waitFor } from '@testing-library/react'
+import PasswordConfirmation from '../auth/PasswordConfirmation'
+
+it('blocks mismatches, revalidates edits and submits only matching passwords', async () => {
+  const submit = jest.fn().mockResolvedValue(undefined)
+  render(<PasswordConfirmation onSubmit={submit} />)
+  const password = screen.getByLabelText('Password', { exact: true })
+  const confirm = screen.getByLabelText('Confirm Password')
+  const button = screen.getByRole('button', { name: 'Continue' })
+  fireEvent.change(screen.getByLabelText('Email address'), { target: { value: 'test@example.com' } })
+  fireEvent.change(password, { target: { value: 'example-password-1' } })
+  expect(button).toBeDisabled()
+  fireEvent.change(confirm, { target: { value: 'different' } })
+  expect(screen.getByRole('alert')).toHaveTextContent('Passwords do not match.')
+  fireEvent.submit(button.closest('form')!)
+  expect(submit).not.toHaveBeenCalled()
+  fireEvent.change(confirm, { target: { value: 'example-password-1' } })
+  expect(button).toBeEnabled()
+  fireEvent.change(password, { target: { value: 'example-password-2' } })
+  expect(button).toBeDisabled()
+  fireEvent.change(confirm, { target: { value: 'example-password-2' } })
+  expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+  fireEvent.click(button)
+  await waitFor(() => expect(submit).toHaveBeenCalledWith('test@example.com', 'example-password-2'))
+})

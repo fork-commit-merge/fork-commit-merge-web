@@ -19,6 +19,8 @@
     "jsx": "react-jsx",
     "incremental": true,
     "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
+    "rootDir": ".",
     "typeRoots": [
       "./node_modules/@types",
       "./src/types"

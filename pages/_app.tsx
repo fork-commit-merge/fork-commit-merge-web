@@ -3,7 +3,7 @@ import type { AppProps } from 'next/app'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import { ClerkProvider } from '@clerk/nextjs'
-import { dark } from '@clerk/themes'
+import { dark } from '@clerk/ui/themes'
 import BackToTopButton from '../components/buttons/BackToTopButton'
 import { Ubuntu } from 'next/font/google'
 import { Ysabeau } from 'next/font/google'
@@ -36,8 +36,9 @@ function MyApp({ Component, pageProps: { ...pageProps } }: AppProps) {
   return (
     <ClerkProvider
       {...pageProps}
+      afterSignOutUrl='/'
       appearance={{
-        baseTheme: dark,
+        theme: dark,
         elements: {
           //* Ensure all text is white and visible in dark mode
           userButtonPopoverCard:
@@ -59,8 +60,10 @@ function MyApp({ Component, pageProps: { ...pageProps } }: AppProps) {
           footerActionText: 'text-white',
           identityPreviewText: 'text-white',
           identityPreviewEditButton: 'text-white',
-          formButtonPrimary: 'font-sans text-white',
-          formButtonSecondary: 'text-white',
+formButtonPrimary:
+  'font-sans !bg-blue-600 !text-white hover:!bg-blue-700',
+formButtonSecondary: 'text-white',
+
           dividerLine: 'text-white',
           dividerText: 'text-white',
           alertText: 'text-white',
@@ -68,7 +71,6 @@ function MyApp({ Component, pageProps: { ...pageProps } }: AppProps) {
           modalBackdrop: 'text-white',
           modalContent: 'text-white [&_*]:text-white',
           //* Ensure all text elements in Clerk components are white
-          '*': 'text-white'
         }
       }}
     >
