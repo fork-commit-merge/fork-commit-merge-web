@@ -430,7 +430,7 @@ const Header = () => {
 
               {isLoaded &&
                 (user ? (
-                  <UserButton afterSignOutUrl='/' />
+                  <UserButton />
                 ) : (
                   <Link href='/sign-in' className='modern-button text-sm'>
                     Sign In
@@ -650,7 +650,7 @@ const Header = () => {
               )}
               {isLoaded && user && (
                 <div className='flex items-center'>
-                  <UserButton afterSignOutUrl='/' />
+                  <UserButton />
                 </div>
               )}
             </div>
