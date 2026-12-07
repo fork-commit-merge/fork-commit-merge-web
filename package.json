@@ -17,7 +17,7 @@
     "@clerk/nextjs": "7.10.11",
     "@clerk/ui": "1.46.0",
     "@heroicons/react": "^2.0.18",
-    "framer-motion": "^12.0.0",
+    "framer-motion": "^15.0.1",
     "next": "16.2.12",
     "react": "18.3.1",
     "react-dom": "18.3.1",
