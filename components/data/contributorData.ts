@@ -9000,4 +9000,10 @@ export const contributorData = [
     avatar: "https://avatars.githubusercontent.com/u/180689494?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
     name: "sakibraza07"
   },
+  {
+    id: "wakashegepromax",
+    url: "https://github.com/wakashegepromax",
+    avatar: "https://avatars.githubusercontent.com/u/8965283?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
+    name: "wakashegepromax"
+  },
 ]
