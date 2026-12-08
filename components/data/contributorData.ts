@@ -9018,4 +9018,10 @@ export const contributorData = [
     avatar: "https://avatars.githubusercontent.com/u/8777777?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
     name: "NginxL"
   },
+  {
+    id: "arnoldsemase",
+    url: "https://github.com/arnoldsemase",
+    avatar: "https://avatars.githubusercontent.com/u/127400308?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
+    name: "arnoldsemase"
+  },
 ]
