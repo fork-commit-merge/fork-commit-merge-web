@@ -9072,4 +9072,10 @@ export const contributorData = [
     avatar: "https://avatars.githubusercontent.com/u/142873217?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
     name: "AniketDubey199"
   },
+  {
+    id: "arpitpatel460606",
+    url: "https://github.com/arpitpatel460606",
+    avatar: "https://avatars.githubusercontent.com/u/284303187?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
+    name: "arpitpatel460606"
+  },
 ]
