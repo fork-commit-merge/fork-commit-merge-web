@@ -9102,4 +9102,10 @@ export const contributorData = [
     avatar: "https://avatars.githubusercontent.com/u/179374478?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
     name: "TEJAS-KATKAR"
   },
+  {
+    id: "Antrojenifer",
+    url: "https://github.com/Antrojenifer",
+    avatar: "https://avatars.githubusercontent.com/u/196664863?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
+    name: "Antrojenifer"
+  },
 ]
