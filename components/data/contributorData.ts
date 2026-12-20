@@ -9120,4 +9120,10 @@ export const contributorData = [
     avatar: "https://avatars.githubusercontent.com/u/358311993?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
     name: "virabot-programming"
   },
+  {
+    id: "shubhamgaike",
+    url: "https://github.com/shubhamgaike",
+    avatar: "https://avatars.githubusercontent.com/u/328688387?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d",
+    name: "shubhamgaike"
+  },
 ]
