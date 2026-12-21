@@ -15,7 +15,7 @@
   "dependencies": {
     "@ant-design/icons": "^6.0.0",
     "@clerk/nextjs": "7.10.11",
-    "@clerk/ui": "1.46.0",
+    "@clerk/ui": "1.47.2",
     "@heroicons/react": "^2.0.18",
     "framer-motion": "^12.0.0",
     "next": "16.2.12",
